@@ -1,0 +1,6 @@
+{
+  "name": "세바 비행학교 · 만풍그룹 항저우 협력 제안서",
+  "description": "세바 비행학교 고승희 원장이 제안하는 만풍그룹 항저우와의 4대 항공 협력 방안 브리핑",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
