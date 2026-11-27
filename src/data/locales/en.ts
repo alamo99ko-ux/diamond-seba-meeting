@@ -160,7 +160,7 @@ export const EN_BRIEFING: BriefingLocale = {
       navLabel: 'Aircraft Sales',
       category: 'Territorial Rights & Korean Dealership Strategy',
       title: 'Regional Sales Territories & Securing the Korean Dealership',
-      subtitle: 'Korean Dealer Appointment, 4-University Parts Depot & KRW 1.0B Fleet Financing',
+      subtitle: 'Korean Dealer Appointment, 4-University Parts Depot & KRW 1.2B Fleet Financing',
       summary:
         'Aircraft sales operate under strictly defined regional territories split between Dealer and Agent tiers. A single license cannot cross borders—selling in the Philippines requires Philippine territory rights, and selling in India requires separate Indian rights. In South Korea, one Agent is already appointed, making a second Agent impractical; however, the Dealer tier remains vacant and available to pursue.',
       keyTakeaway:
@@ -218,9 +218,9 @@ export const EN_BRIEFING: BriefingLocale = {
       },
       addenda: [
         {
-          kicker: 'Demand Acceleration · KRW 1.0B Aircraft Financing & Membership Models',
+          kicker: 'Demand Acceleration · KRW 1.2B Aircraft Financing & Membership Models',
           title: 'Installments, Leasing, Asset Syndication & Club Memberships to Grow Diamond Fleet',
-          body: 'At an estimated unit price of around KRW 1.0 billion, pairing aircraft sales with long-term installment financing, financial leasing, small-group in-kind asset syndication, and golf/resort-style flying club memberships will markedly widen buyer demand. Through these structures, affiliated overseas schools in Cebu, Mongolia, and Saipan can also be guided to transition long-term toward Diamond Aircraft fleets or in-kind co-investment.',
+          body: 'At an estimated unit price of around KRW 1.2 billion, pairing aircraft sales with long-term installment financing, financial leasing, small-group in-kind asset syndication, and golf/resort-style flying club memberships will markedly widen buyer demand. Through these structures, affiliated overseas schools in Cebu, Mongolia, and Saipan can also be guided to transition long-term toward Diamond Aircraft fleets or in-kind co-investment.',
           points: [
             {
               label: 'Long-Term Installment Plans',
